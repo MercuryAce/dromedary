@@ -1,19 +1,28 @@
 # Dromedary (DRM52)
 
-Fixed-supply Token-2022 mint in preparation. 9 decimals. Planned supply 1,000,000,052.
+Fixed-supply Token-2022 mint. 9 decimals. Supply 1,000,000,052.
 
-No Dromedary mint exists yet. There is no pool.
+There is no pool.
 
-## Public files
+## Mainnet
 
-- Icon: https://raw.githubusercontent.com/MercuryAce/dromedary/main/assets/icon.png
-- Metadata: https://raw.githubusercontent.com/MercuryAce/dromedary/main/metadata.json
+Mint: `9uogY1ikNCoBdhn6AVGjXgQazr1YECWr2M4fDXMLAfrA`
 
-## Planned launch split
+Program: `TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb`
 
-| Wallet | Address | Planned balance |
+Supply: `1000000052000000000`
+
+Decimals: 9
+
+Mint authority is disabled. Freeze authority is unset. Metadata and metadata-pointer authorities are disabled.
+
+| Wallet | Address | Balance |
 |---|---|---|
 | Treasury | `2QVQAoH5982Y49RZHHW2RZszUxzRYBpCvDGqT274mn2Y` | 1,000,000,000 |
 | Operations | `7ABYGgS26wJQhSx4NJJjhjy1ZbRSriL6pZxP7oEUUKEi` | 52 |
 
-The mint address will be recorded here after the mint exists.
+Metadata: https://raw.githubusercontent.com/MercuryAce/dromedary/main/metadata.json
+
+Icon: https://raw.githubusercontent.com/MercuryAce/dromedary/main/assets/icon.png
+
+The on-chain name, symbol, and metadata URI cannot be changed.
