@@ -1,0 +1,3 @@
+icon https://gateway.irys.xyz/FTPkHBjXduiCrxfU3Z1UtW2xbkhggsxLmbJN3XfSKzMD
+dunes https://gateway.irys.xyz/HcxrrciK8ytmKxQULXDyZibJhM6a1HAF2xEuAPcfooWH
+metadata https://gateway.irys.xyz/Bj8DpqLG2eWhFvzGemngfX97nUxvuYvJsE2UuKu6zths
