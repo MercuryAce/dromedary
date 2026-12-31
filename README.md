@@ -4,6 +4,8 @@ Fixed-supply Token-2022 mint. 9 decimals. Supply 1,000,000,052.
 
 There is no pool.
 
+[Dromedary site](https://mercuryace.github.io/dromedary/)
+
 ## Mainnet
 
 Mint: `9uogY1ikNCoBdhn6AVGjXgQazr1YECWr2M4fDXMLAfrA`
@@ -26,3 +28,5 @@ Metadata: https://raw.githubusercontent.com/MercuryAce/dromedary/main/metadata.j
 Icon: https://raw.githubusercontent.com/MercuryAce/dromedary/main/assets/icon.png
 
 The on-chain name, symbol, and metadata URI cannot be changed.
+
+Solscan: [https://solscan.io/token/9uogY1ikNCoBdhn6AVGjXgQazr1YECWr2M4fDXMLAfrA](https://solscan.io/token/9uogY1ikNCoBdhn6AVGjXgQazr1YECWr2M4fDXMLAfrA)
