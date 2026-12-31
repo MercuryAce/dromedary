@@ -1,0 +1,7 @@
+.keys/
+.env
+id.json
+*-keypair.json
+*-payer.json
+drm-payer.json
+iCloud Photos.zip
